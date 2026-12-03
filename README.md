@@ -52,11 +52,11 @@
 
 ## 🚀 Featured Projects
 
-- **[SAE — School Administration System](https://github.com/Xavi1324/sae)** — Multi-tenant SaaS for school management (grades, attendance, audit trails) built for Dominican high schools.
-- **[FinanceApp](https://github.com/Xavi1324/FinanceApp)** — Personal finance tracker with weekly periods, card balances, and recurring payments.
-- **[FlexyFlip](https://github.com/Xavi1324/FlexyFlip)** — SaaS for Amazon FBA product analysis. Spring Boot backend + TypeScript frontend.
+- **[SaludPro](https://github.com/Xavi1324/SaludPro)** — Patient management system built with ASP.NET Core 8 MVC.
 - **[RestaurantApi](https://github.com/Xavi1324/RestaurantApi)** — REST API for a restaurant ordering application built with ASP.NET Core.
 - **[AtlasScore](https://github.com/Xavi1324/AtlasScore)** — Web app that analyzes countries through macroeconomic indicators.
+- **[ElectionCore](https://github.com/Xavi1324/ElectionCore-)** — Web platform for electoral management: secure voter registration and results.
+- **[StreamingApp](https://github.com/Xavi1324/StreamingApp)** — Video streaming application built with ASP.NET Core MVC 8.
 - **[Dyett HVAC](https://github.com/Xavi1324/dyett-hvac)** — Business website for an HVAC company in Elizabeth, NJ.
 
 ---
